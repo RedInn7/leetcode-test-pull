@@ -1,0 +1,13 @@
+{
+  "question_id": 26,
+  "title": "Remove Duplicates from Sorted Array",
+  "slug": "remove-duplicates-from-sorted-array",
+  "total_testcases": 362,
+  "extracted_count": 1,
+  "testcases": [
+    {
+      "input": "[1,1,2]",
+      "expected_output": "[1,2]"
+    }
+  ]
+}

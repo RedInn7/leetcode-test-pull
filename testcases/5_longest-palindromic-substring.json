@@ -1,0 +1,17 @@
+{
+  "question_id": 5,
+  "title": "Longest Palindromic Substring",
+  "slug": "longest-palindromic-substring",
+  "total_testcases": 143,
+  "extracted_count": 2,
+  "testcases": [
+    {
+      "input": "\"babad\"",
+      "expected_output": "\"bab\""
+    },
+    {
+      "input": "\"cbbd\"",
+      "expected_output": "\"bb\""
+    }
+  ]
+}

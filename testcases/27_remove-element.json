@@ -1,0 +1,13 @@
+{
+  "question_id": 27,
+  "title": "Remove Element",
+  "slug": "remove-element",
+  "total_testcases": 116,
+  "extracted_count": 1,
+  "testcases": [
+    {
+      "input": "[3,2,2,3]\n3",
+      "expected_output": "[2,2]"
+    }
+  ]
+}

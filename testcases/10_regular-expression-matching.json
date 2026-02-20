@@ -1,0 +1,89 @@
+{
+  "question_id": 10,
+  "title": "Regular Expression Matching",
+  "slug": "regular-expression-matching",
+  "total_testcases": 354,
+  "extracted_count": 20,
+  "testcases": [
+    {
+      "input": "\"aa\"\n\"a\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"aa\"\n\"a*\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"ab\"\n\".*\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aab\"\n\"c*a*b\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"mississippi\"\n\"mis*is*p*.\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"mississippi\"\n\"mis*is*ip*.\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aa\"\n\"aa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aaa\"\n\"aa\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"aa\"\n\".*\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"abcd\"\n\"d*\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"ab\"\n\".*c\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"aaa\"\n\"aaa\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aaa\"\n\"aaaa\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"aaa\"\n\"a.a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aaa\"\n\".a\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"aaa\"\n\"a*a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aaa\"\n\"ab*a\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"aaa\"\n\"ab*ac*a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aaa\"\n\"ab*a*c*a\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"aaca\"\n\"ab*a*c*a\"",
+      "expected_output": "true"
+    }
+  ]
+}

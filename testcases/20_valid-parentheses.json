@@ -1,0 +1,89 @@
+{
+  "question_id": 20,
+  "title": "Valid Parentheses",
+  "slug": "valid-parentheses",
+  "total_testcases": "?",
+  "extracted_count": 20,
+  "testcases": [
+    {
+      "input": "\"()\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"()[]{}\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"(]\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"([])\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"([)]\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"{[]}\"",
+      "expected_output": "true"
+    },
+    {
+      "input": "\"[\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"]\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"((\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"){\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"(){}}{\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"({{{{}}}))\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"[[[[[[[[[[[[[[[[[[[\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"({[)\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"(}{)\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"([\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\")(){}\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"([]){\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"]()\"",
+      "expected_output": "false"
+    },
+    {
+      "input": "\"([]\"",
+      "expected_output": "false"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "leetcode-test",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "save-auth": "node scraper.mjs save-auth",
+    "scrape": "node scraper.mjs",
+    "scrape:visible": "HEADLESS=false node scraper.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

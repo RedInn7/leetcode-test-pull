@@ -1,0 +1,13 @@
+{
+  "question_id": 21,
+  "title": "Merge Two Sorted Lists",
+  "slug": "merge-two-sorted-lists",
+  "total_testcases": 208,
+  "extracted_count": 1,
+  "testcases": [
+    {
+      "input": "[1,2,4]\n[1,3,4]",
+      "expected_output": "[1,1,2,3,4,4]"
+    }
+  ]
+}

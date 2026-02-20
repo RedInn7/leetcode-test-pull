@@ -1,0 +1,89 @@
+{
+  "question_id": 3,
+  "title": "Longest Substring Without Repeating Characters",
+  "slug": "longest-substring-without-repeating-characters",
+  "total_testcases": "?",
+  "extracted_count": 20,
+  "testcases": [
+    {
+      "input": "\"abcabcbb\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "\"bbbbb\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"pwwkew\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "\"\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "\" \"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"   \"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"c\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"aa\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"au\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"aab\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"cdd\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"bdb\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"eee\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"bwf\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "\"aaaa\"",
+      "expected_output": "1"
+    },
+    {
+      "input": "\"abba\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"aaca\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"abcb\"",
+      "expected_output": "3"
+    },
+    {
+      "input": "\"brnk\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "\"dvdf\"",
+      "expected_output": "3"
+    }
+  ]
+}

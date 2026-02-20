@@ -1,0 +1,89 @@
+{
+  "question_id": 32,
+  "title": "Longest Valid Parentheses",
+  "slug": "longest-valid-parentheses",
+  "total_testcases": 235,
+  "extracted_count": 20,
+  "testcases": [
+    {
+      "input": "\"(()\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\")()())\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "\"\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "\"(\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "\")\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "\")(\"",
+      "expected_output": "0"
+    },
+    {
+      "input": "\"()\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"())\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"()()\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "\"()(())\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "\"(()()\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "\"()(()\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\"(()())\"",
+      "expected_output": "6"
+    },
+    {
+      "input": "\"((()))())\"",
+      "expected_output": "8"
+    },
+    {
+      "input": "\")()())()()(\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "\"(())(\"",
+      "expected_output": "4"
+    },
+    {
+      "input": "\")(((((()())()()))()(()))(\"",
+      "expected_output": "22"
+    },
+    {
+      "input": "\")()(((())))(\"",
+      "expected_output": "10"
+    },
+    {
+      "input": "\"))))((()((\"",
+      "expected_output": "2"
+    },
+    {
+      "input": "\")))))(((()(\"",
+      "expected_output": "2"
+    }
+  ]
+}
